@@ -1,22 +1,42 @@
-import React from 'react';
 import { certificates } from '../data/portfolioData';
 
 const CertificateCard = ({ cert, aosDelay }) => (
   <div 
     data-aos="zoom-in"
     data-aos-delay={aosDelay}
-    className="bg-black/20 backdrop-blur-sm rounded-2xl p-5 border border-white/10 hover:border-white/25 hover:scale-105 hover:shadow-[0_15px_40px_rgba(0,0,0,0.3)] transition-all duration-500 cursor-default group"
+    className="bg-black/20 backdrop-blur-sm rounded-2xl p-5 border border-white/10 hover:border-white/25 hover:scale-[1.02] hover:shadow-[0_15px_40px_rgba(0,0,0,0.3)] transition-all duration-500 cursor-default group flex flex-col justify-between h-full"
   >
-    <div className="flex items-start gap-4">
-      <span className="text-2xl mt-0.5 group-hover:scale-110 transition-transform duration-300">{cert.icon}</span>
-      <div>
-        <h3 className="text-white font-bold text-sm md:text-base leading-tight mb-1 group-hover:text-white transition-colors">
-          {cert.name}
-        </h3>
-        <p className="text-white/50 text-xs font-semibold uppercase tracking-wider">
-          {cert.issuer}
-        </p>
+    <div>
+      <div className="flex items-start gap-4 mb-4">
+        <span className="text-2xl mt-0.5 group-hover:scale-110 transition-transform duration-300">{cert.icon}</span>
+        <div>
+          <h3 className="text-white font-bold text-sm md:text-base leading-tight mb-1 transition-colors">
+            {cert.name}
+          </h3>
+          <p className="text-white/50 text-xs font-semibold uppercase tracking-wider">
+            {cert.issuer}
+          </p>
+        </div>
       </div>
+    </div>
+    
+    {/* Action Buttons */}
+    <div className="flex gap-2 mt-4 pt-4 border-t border-white/5">
+      <a
+        href="/Certificate.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="flex-1 text-center py-2 px-3 rounded-xl bg-white/10 border border-white/15 text-white hover:bg-white/20 transition-all duration-300 font-sans text-xs font-bold"
+      >
+        View
+      </a>
+      <a
+        href="/Certificate.pdf"
+        download="Pavani_Dulipudi_Certificate.pdf"
+        className="flex-1 text-center py-2 px-3 rounded-xl bg-white text-[#ff2a2a] hover:bg-red-50 transition-all duration-300 font-sans text-xs font-bold"
+      >
+        Download
+      </a>
     </div>
   </div>
 );

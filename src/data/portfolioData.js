@@ -1,48 +1,47 @@
 // ============================================================
-// portfolioData.js — Centralized configuration for Md Yusuf's Portfolio
+// portfolioData.js — Centralized configuration for Pavani Dulipudi's Portfolio
 // All external links, personal info, and content in one place.
 // Update this file to change any content across the entire site.
 // ============================================================
 
 export const personalInfo = {
-  name: "Md Yusuf",
-  firstName: "Md Yusuf",
-  brandName: "Md Yusuf",
-  title: "Full Stack & Java Developer",
-  location: "Bhopal, India",
-  phone: "+91 99396-08743",
+  name: "Pavani Dulipudi",
+  firstName: "Pavani",
+  brandName: "Pavani",
+  title: "Python Full Stack Developer",
+  location: "Kakinada, Andhra Pradesh",
+  phone: "+91-7702756569",
   emails: {
-    primary: "mdyusufcse096@iesuniversity.ac.in",
-    secondary: "yusuf.rgpv@gmail.com",
+    primary: "Pavani.d.2504@gmail.com",
   },
   summary:
-    "Aspiring software engineer and motivated B.Tech Computer Science student with solid skills in Java, Spring Boot, React, and Python. Passionate about building scalable full-stack applications with clean architecture and modern tech stacks.",
-  resumeUrl: "/Md_Yusuf_Resume_2026.pdf",
+    "Motivated and analytical Python Full Stack Developer and Data Analytics aspirant. Experienced in building responsive full-stack web applications, AI-based traffic intelligence systems, and data-driven insights using Python, React, Flask, and SQL.",
+  resumeUrl: "/Pavani_Dulipudi_Resume.pdf",
 };
 
 export const socialLinks = {
-  github: "https://github.com/mdyusuf0",
-  linkedin: "https://linkedin.com/in/mdyusuf0",
-  instagram: "https://instagram.com/heyyusuffff",
+  github: "https://github.com/Pavani-Dulipudi",
+  linkedin: "https://www.linkedin.com/in/contactpavanidulipudi",
+  instagram: null, // Disabled for Pavani
 };
 
 export const heroContent = {
-  greeting: "Hi, I'm Md Yusuf",
-  titleHighlight: "Full Stack & Java Developer",
+  greeting: "Hi, I'm Pavani Dulipudi",
+  titleHighlight: "Python Full Stack Developer",
   subtitle:
-    "I build fast, scalable applications using Java, Spring Boot, MERN Stack, and Python.",
+    "I build responsive full-stack web applications and data-driven solutions using Python, Flask, React, and SQL.",
   ctaPrimary: { text: "View My Work", href: "#projects" },
   ctaSecondary: {
     text: "Contact Me",
-    href: "mailto:mdyusufcse096@iesuniversity.ac.in?subject=Hiring Inquiry – Portfolio&body=Hello Md Yusuf,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
+    href: "mailto:Pavani.d.2504@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello Pavani,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
   },
-  ctaResume: { text: "Download Resume", href: "/Md_Yusuf_Resume_2026.pdf" },
+  ctaResume: { text: "Download Resume", href: "/Pavani_Dulipudi_Resume.pdf" },
 };
 
 export const aboutContent = {
   heading: "Hello!",
-  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Md Yusuf</span>, an aspiring software engineer based in Bhopal, India, dedicated to crafting clean, functional, and highly scalable full-stack applications.`,
-  techStack: ["Java", "Spring Boot", "MERN Stack"],
+  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Pavani Dulipudi</span>, a Python Full Stack Developer based in Kakinada, Andhra Pradesh, dedicated to engineering robust web applications, data intelligence tools, and machine learning projects.`,
+  techStack: ["Python", "SQL", "React.js"],
 };
 
 export const skillsContent = {
@@ -75,285 +74,195 @@ export const skillsContent = {
   endText: "Ready to ship!",
 };
 
-// Brand New Technical Skills Data
+// Technical Skills Data
 export const technicalSkills = {
   categories: [
     {
       title: "Programming Languages",
       skills: [
-        { name: "Java", level: 90 },
-        { name: "C++", level: 85 },
-        { name: "Python", level: 75 }
+        { name: "Python", level: 90 },
+        { name: "Java (Basics)", level: 70 }
       ]
     },
     {
-      title: "Full Stack",
+      title: "Web & Full Stack",
       skills: [
-        { name: "MERN Stack", level: 90 },
-        { name: "HTML", level: 95 },
-        { name: "CSS", level: 90 },
-        { name: "JavaScript", level: 92 }
+        { name: "React.js", level: 85 },
+        { name: "JavaScript", level: 80 },
+        { name: "HTML5 & CSS3", level: 90 }
       ]
     },
     {
-      title: "Backend",
+      title: "Backend & Databases",
       skills: [
-        { name: "Spring Boot", level: 88 },
-        { name: "FastAPI", level: 75 },
-        { name: "REST APIs", level: 90 }
+        { name: "Flask", level: 80 },
+        { name: "SQL & MySQL", level: 85 },
+        { name: "REST APIs", level: 85 }
       ]
     },
     {
-      title: "Databases",
+      title: "Core Skills",
       skills: [
-        { name: "MongoDB", level: 88 },
-        { name: "MySQL", level: 85 },
-        { name: "Firebase", level: 80 }
+        { name: "Data Visualization", level: 85 },
+        { name: "Data Cleaning", level: 82 },
+        { name: "Data Validation", level: 80 }
       ]
     },
     {
-      title: "Tools & Automation",
+      title: "Tools & Software",
       skills: [
-        { name: "Git & GitHub", level: 90 },
-        { name: "VS Code", level: 95 },
-        { name: "Postman", level: 88 },
-        { name: "n8n", level: 82 },
-        { name: "MongoDB Compass", level: 85 },
-        { name: "Antigravity", level: 80 },
-        { name: "Codex", level: 75 }
-      ]
-    },
-    {
-      title: "Computer Science Concepts",
-      skills: [
-        { name: "Data Structures", level: 88 },
-        { name: "Algorithms", level: 85 },
-        { name: "DBMS", level: 86 },
-        { name: "OOP", level: 90 },
-        { name: "Software Engineering", level: 84 }
+        { name: "VS Code", level: 90 },
+        { name: "Git & GitHub", level: 85 },
+        { name: "Jupyter Notebook", level: 85 },
+        { name: "Microsoft Excel", level: 85 }
       ]
     }
   ]
 };
 
-// Brand New Content Creation Data
+// Content Creation Data (Left empty and disabled)
 export const contentCreation = {
   badge: "Cinematic Content",
   heading: "Creative Direction & Cinematic Edits",
   description: "Beyond coding, I craft visual stories with premium editing, color grading, and creative pacing.",
-  categories: [
-    {
-      title: "Cinematic Reels",
-      description: "Visual stories crafted with cinematic lighting, premium color grading, and high-impact sound design.",
-      stats: "50+ Reels Created",
-      icon: "🎥"
-    },
-    {
-      title: "Travel Videos",
-      description: "Immersive travel vlogs and aesthetic edits capturing cultures, landscapes, and visual rhythms.",
-      stats: "15+ Countries/Cities",
-      icon: "✈️"
-    },
-    {
-      title: "Educational Reels",
-      description: "Fast-paced tech tutorials and educational content designed to simplify coding and software engineering.",
-      stats: "100k+ Views",
-      icon: "🧠"
-    },
-    {
-      title: "My Own Creative Edits",
-      description: "Experimental transitions, 3D overlays, and trendsetting visual effects that push creative bounds.",
-      stats: "Personal Projects",
-      icon: "⚡"
-    }
-  ]
+  categories: []
 };
 
-// Brand New Leadership Data
+// Leadership Data
 export const leadershipList = [
   {
-    title: "IEEE Madhya Pradesh Section (Social Media Team)",
-    description: "Managed and coordinated digital content, driving audience engagement and designing interactive visual campaigns for tech events.",
-    role: "Social Media Coordinator",
-    badge: "Volunteer"
-  },
-  {
-    title: "Team Coordinator – Go-Kart International Racing 2K25",
-    description: "Led multi-disciplinary teams in project management, budget control, and logistics coordination for a high-profile international racing event.",
-    role: "Team Coordinator",
+    title: "Team Lead – Community Voice Development",
+    description: "Led and managed a team in developing the Community Voice platform, aligning React-based frontend, Flask backend, and MySQL database for seamless civic issue reporting and resolution within timelines.",
+    role: "Team Lead",
     badge: "Leadership"
   },
   {
-    title: "5-Day MOE IDE Bootcamp, Roorkee",
-    description: "Participated in an intensive Innovation, Design, and Entrepreneurship Bootcamp organized by the Ministry of Education at IIT Roorkee.",
-    role: "Bootcamp Graduate",
-    badge: "Innovation"
-  },
-  {
-    title: "Hosted INFORIA Tech Summit Hackathon",
-    description: "Organized and hosted the flagship hackathon, managing registrations, mentoring participant teams, and coordinating judge evaluations.",
-    role: "Hackathon Organizer",
+    title: "Event Coordinator – TARANG",
+    description: "Served as the coordinator for the TARANG college event, managing logistics, scheduling, team tasks, and general event operations.",
+    role: "Coordinator",
     badge: "Co-Curricular"
-  },
-  {
-    title: "Event Coordinator & Anchoring – INFORIA 2K25",
-    description: "Coordinated technical events and served as the main stage anchor, speaking in front of large crowds and managing the summit flow.",
-    role: "Stage Anchor & Coordinator",
-    badge: "Public Speaking"
   }
 ];
 
-// Brand New Internships Data
+// Internships & Experience Data
 export const internshipsList = [
   {
-    organization: "Netlink, Bhopal",
-    role: "Data Analytics & BI Tools Intern",
-    duration: "June 2025 - August 2025",
-    skills: ["Data Analytics", "Business Intelligence", "Dashboard Design", "Data Modeling"],
-    tech: ["Lumenore", "MySQL", "Excel", "BI Tools"]
+    organization: "Smart Minds",
+    role: "Python Full Stack Trainee",
+    duration: "Training Period",
+    skills: ["Full Stack Development", "Backend Logic", "Database Operations", "Hands-on Experience"],
+    tech: ["Python", "HTML", "CSS", "JavaScript"]
   },
   {
-    organization: "Canva",
-    role: "Visual Content Creator & Designer",
-    duration: "May 2024 - June 2024",
-    skills: ["Visual Designing", "Poster Design", "Team Branding", "Asset Creation"],
-    tech: ["Canva Pro", "Figma", "Canva Design Suite"]
+    organization: "Smart Bridge",
+    role: "Artificial Intelligence Intern",
+    duration: "Internship",
+    skills: ["AI vehicle detection", "Traffic Flow Analysis", "Machine Learning Algorithms", "Data-driven Insights"],
+    tech: ["Python", "AI/ML", "Computer Vision"]
   },
   {
-    organization: "CollegeTips.in",
-    role: "Web Development Intern",
-    duration: "1 Month (Offline)",
-    skills: ["Frontend Development", "Responsive Layouts", "API Testing", "Web Performance"],
-    tech: ["HTML5", "CSS3", "JavaScript", "Bootstrap"]
+    organization: "Talent Shine Private Limited",
+    role: "Data Analytics Intern",
+    duration: "Internship",
+    skills: ["Data Analytics Concepts", "Data Handling", "Analytical Thinking", "Problem Solving"],
+    tech: ["Excel", "SQL", "Python"]
   }
 ];
 
-// Brand New Soft Skills Data
+// Soft Skills Data
 export const softSkillsList = [
-  { name: "Leadership", icon: "👑", desc: "Guiding teams, managing tasks, and driving project completion with shared vision." },
-  { name: "Public Speaking", icon: "🎤", desc: "Confident stage presence, anchoring summits, and delivering articulate technical ideas." },
-  { name: "Team Collaboration", icon: "🤝", desc: "Collaborating across fields, building racing carts, and engineering code in sync." },
-  { name: "Communication", icon: "💬", desc: "Clear, concise, and structured interactions in both business and technical contexts." },
-  { name: "Problem Solving", icon: "🧩", desc: "Breaking down complex engineering tasks into clean, logical, and modular pieces." },
-  { name: "Adaptability", icon: "🌟", desc: "Quick to pick up new frameworks like FastAPI, Spring Boot, or automation tools like n8n." },
-  { name: "Creativity", icon: "🎨", desc: "Blending cinematic aesthetics with software structure to build premium experiences." },
-  { name: "Time Management", icon: "⏰", desc: "Balancing B.Tech studies, event hosting, and developing robust software platforms." }
+  { name: "Clear Communication", icon: "💬", desc: "Expressing ideas articulately and professionally in team environments." },
+  { name: "Problem Solving", icon: "🧩", desc: "Breaking down complex engineering tasks into logical, manageable pieces." },
+  { name: "Adaptability", icon: "🌟", desc: "Quickly learning new technologies, tools, and methodologies." }
 ];
 
 export const projects = [
   {
-    id: "foodmesh",
+    id: "community-voice",
     number: "01",
     badge: "🚀 Flagship Project",
-    title: "FoodMesh",
+    title: "Community Voice",
     description:
-      "FoodMesh — An enterprise-grade multi-tenant restaurant management and food ordering SaaS platform inspired by UrbanPiper. It enables restaurants to manage multiple outlets, menus, inventory, customers, staff, and orders through a scalable architecture with secure authentication, role-based access control, and real-time operations. Built with React, Next.js, NestJS, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Kubernetes, and AWS.",
+      "A smart community problem reporting system developed as a full-stack web application for reporting and managing civic issues across urban and rural areas. Built using React.js, Flask, and MySQL. It features role-based access control for citizens and administrators (allowing secure complaint submission, tracking, and assignment workflows) and an interactive Admin Dashboard with full CRUD operations to monitor issue resolution progress.",
     techTags: [
-      "React",
-      "Next.js",
-      "NestJS",
-      "PostgreSQL",
-      "Redis",
-      "Kafka",
-      "Elasticsearch",
-      "Docker",
-      "Kubernetes",
-      "AWS",
+      "React.js",
+      "Flask",
+      "MySQL",
+      "RESTful API",
+      "Role-Based Access",
+      "Admin Dashboard",
+      "CRUD Operations"
     ],
     links: {
-      github: "https://github.com/ersamirsingh/UrbanPiper",
+      github: "https://github.com/Pavani-Dulipudi/Community-Voice",
       demo: null,
     },
     isFlagship: true,
+    screenshots: [
+      { name: "Home Page", path: "home-page.png" },
+      { name: "Services Page", path: "services.png" },
+      { name: "Complaint Form", path: "complaint-form.png" },
+      { name: "Admin Dashboard", path: "dashboard.png" }
+    ]
   },
   {
-    id: "karigar",
+    id: "portfolio-website",
     number: "02",
-    badge: null,
-    title: "Karigar",
+    badge: "Personal Project",
+    title: "Personal Portfolio Website",
     description:
-      "A platform connecting local skilled workers with customers, featuring real-time search, worker profiles, and booking management with full database integration.",
-    techTags: ["React", "Node.js", "MongoDB", "Express", "REST API"],
+      "Designed and developed a personal portfolio website to showcase academic projects, technical skills, and resume details. Implemented a responsive design using HTML and CSS for cross-device compatibility, featuring a clean, modern, and user-friendly interface.",
+    techTags: ["HTML", "CSS", "Responsive Design", "UI/UX Design"],
     links: {
-      github: "https://github.com/mdyusuf0/Karigar",
-      frontendDemo: "https://karigar-frontend.onrender.com",
-      backendApi: "https://karigar-zny2.onrender.com",
+      github: "https://github.com/Pavani-Dulipudi",
+      demo: null
     },
     isFlagship: false,
-  },
-  {
-    id: "sentiment-analysis",
-    number: "03",
-    badge: null,
-    title: "AI-Powered Sentiment Analysis",
-    description:
-      "A full-stack web application that analyzes citizen feedback using Artificial Intelligence to classify sentiments as positive, negative, or neutral. Features a responsive React frontend, a Node.js backend, MongoDB for data storage, and n8n automation for workflow orchestration — enabling real-time insights and efficient feedback management.",
-    techTags: ["React", "Node.js", "MongoDB", "n8n", "AI/ML", "REST API"],
-    links: {
-      github: "#", // Update when available
-    },
-    isFlagship: false,
-  },
+    screenshots: []
+  }
 ];
 
 export const certificates = {
   featured: [
     {
-      name: "Oracle Cloud Infrastructure 2025",
-      issuer: "Oracle",
-      icon: "☁️",
+      name: "Data Analytics Internship",
+      issuer: "Talent Shine India Pvt. Ltd.",
+      icon: "📊",
     },
     {
-      name: "Programming in Java (94%)",
-      issuer: "NPTEL",
-      icon: "☕",
-    },
-    {
-      name: "C Programming & Assembly Language",
-      issuer: "NPTEL",
-      icon: "⚙️",
-    },
-    {
-      name: "Technology Job Simulation",
-      issuer: "Deloitte",
+      name: "Deloitte Data Analytics Job Simulation",
+      issuer: "Forage",
       icon: "💼",
     },
     {
-      name: "Career Edge – IT Primer",
-      issuer: "TCS iON",
-      icon: "🎓",
-    },
-    {
-      name: "Fundamentals of BI & Analytics",
-      issuer: "Lumenore",
-      icon: "📊",
+      name: "Programming with Python 3.X",
+      issuer: "Simplilearn",
+      icon: "🐍",
     },
   ],
-  viewAllUrl:
-    "https://drive.google.com/file/d/1ObdGWtVSx8SsfR4AcbCySSd9LFXcAs9f/view?usp=sharing",
+  viewAllUrl: "/Certificate.pdf",
 };
 
 export const education = {
-  degree: "B.Tech – Computer Science & Engineering",
-  institution: "IES College of Technology (RGPV)",
-  cgpa: "8.35",
-  graduation: "2027",
-  twelfth: "12th Science – 81%",
-  tenth: "10th CBSE – 70%",
+  degree: "B.E. – Electronics & Communication Engineering",
+  institution: "Bonam Venkata Chalamayya Engineering College",
+  cgpa: "8.85",
+  graduation: "2026",
+  twelfth: "Intermediate MPC – 72%",
+  tenth: "10th Board (BSE) – 99%",
 };
 
 export const footerContent = {
   taglines: [
-    "Software Engineering & Web Dev",
-    "Java · Spring Boot · React",
-    "Full Stack Applications",
+    "Python Full Stack Development",
+    "Data Analytics & AI",
+    "Responsive Web Applications",
   ],
-  credential: "B.Tech CSE · CGPA 8.35",
-  copyright: `© ${new Date().getFullYear()} Md Yusuf | Built with React`,
+  credential: "B.E. ECE · CGPA 8.85",
+  copyright: `© \${new Date().getFullYear()} Pavani Dulipudi | Built with React`,
 };
 
 // EmailJS Configuration
-// Will read directly from environment variables in Vite (starting with VITE_)
 export const emailjsConfig = {
   serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID || "YOUR_EMAILJS_SERVICE_ID",
   templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "YOUR_EMAILJS_TEMPLATE_ID",

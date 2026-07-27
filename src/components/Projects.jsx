@@ -1,5 +1,18 @@
-import React from 'react';
+import { useState } from 'react';
 import { projects, socialLinks } from '../data/portfolioData';
+
+// Import project screenshots
+import complaintFormImg from '../assets/projects/complaint-form.png';
+import dashboardImg from '../assets/projects/dashboard.png';
+import homePageImg from '../assets/projects/home-page.png';
+import servicesImg from '../assets/projects/services.png';
+
+const imageMap = {
+  'complaint-form.png': complaintFormImg,
+  'dashboard.png': dashboardImg,
+  'home-page.png': homePageImg,
+  'services.png': servicesImg,
+};
 
 const GitHubIcon = () => (
   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -13,7 +26,7 @@ const ExternalLinkIcon = () => (
   </svg>
 );
 
-const ProjectCard = ({ project, aosDelay }) => (
+const ProjectCard = ({ project, aosDelay, onImageClick }) => (
   <div 
     data-aos="fade-up"
     data-aos-delay={aosDelay}
@@ -47,7 +60,7 @@ const ProjectCard = ({ project, aosDelay }) => (
       </p>
 
       {/* Tech Tags */}
-      <div className="flex flex-wrap gap-2 mb-8">
+      <div className="flex flex-wrap gap-2 mb-6">
         {project.techTags.map((tag) => (
           <span 
             key={tag}
@@ -57,6 +70,32 @@ const ProjectCard = ({ project, aosDelay }) => (
           </span>
         ))}
       </div>
+
+      {/* Screenshot Gallery */}
+      {project.screenshots && project.screenshots.length > 0 && (
+        <div className="mt-6 border-t border-white/5 pt-6 mb-8">
+          <h4 className="text-white/60 text-xs font-mono font-bold uppercase tracking-widest mb-4">Project Screenshots</h4>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            {project.screenshots.map((shot) => (
+              <div 
+                key={shot.name}
+                className="relative aspect-video rounded-xl overflow-hidden cursor-pointer group/shot border border-white/10 hover:border-red-500/30 transition-all duration-500 bg-gray-900 shadow-md"
+                onClick={() => onImageClick({ src: imageMap[shot.path], alt: shot.name })}
+              >
+                <img 
+                  src={imageMap[shot.path]} 
+                  alt={shot.name} 
+                  className="w-full h-full object-cover group-hover/shot:scale-110 transition-transform duration-500"
+                />
+                {/* Hover Overlay */}
+                <div className="absolute inset-0 bg-black/60 opacity-0 group-hover/shot:opacity-100 flex items-center justify-center transition-all duration-500">
+                  <span className="text-white text-[9px] font-mono tracking-widest uppercase font-bold py-1.5 px-3 border border-white/20 rounded-full bg-black/30 backdrop-blur-sm">View Large</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
 
       {/* Action Buttons */}
       <div className="flex flex-wrap gap-3">
@@ -73,7 +112,7 @@ const ProjectCard = ({ project, aosDelay }) => (
           </a>
         )}
 
-        {/* Live Demo (single) */}
+        {/* Live Demo */}
         {project.links.demo !== undefined && (
           <a 
             href={project.links.demo || '#'}
@@ -89,38 +128,14 @@ const ProjectCard = ({ project, aosDelay }) => (
             {project.links.demo ? 'Live Demo' : 'Demo Coming Soon'}
           </a>
         )}
-
-        {/* Frontend Demo (Karigar) */}
-        {project.links.frontendDemo && (
-          <a 
-            href={project.links.frontendDemo}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#ff2a2a] text-white text-sm font-semibold hover:bg-red-600 hover:shadow-[0_0_20px_rgba(255,42,42,0.4)] transition-all duration-300"
-          >
-            <ExternalLinkIcon />
-            Frontend Demo
-          </a>
-        )}
-
-        {/* Backend API (Karigar) */}
-        {project.links.backendApi && (
-          <a 
-            href={project.links.backendApi}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-semibold hover:bg-white/20 transition-all duration-300"
-          >
-            <ExternalLinkIcon />
-            Backend API
-          </a>
-        )}
       </div>
     </div>
   </div>
 );
 
 const Projects = () => {
+  const [activeImage, setActiveImage] = useState(null);
+
   return (
     <section id="projects" className="bg-[#0a0a0a] pt-24 pb-32 px-6 md:px-12 w-full relative overflow-hidden font-sans bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]">
       <div className="max-w-6xl mx-auto">
@@ -145,6 +160,7 @@ const Projects = () => {
               key={project.id} 
               project={project} 
               aosDelay={String((index + 1) * 100)}
+              onImageClick={setActiveImage}
             />
           ))}
         </div>
@@ -165,6 +181,38 @@ const Projects = () => {
           </a>
         </div>
       </div>
+
+      {/* Lightbox Modal */}
+      {activeImage && (
+        <div 
+          className="fixed inset-0 z-[99999] flex flex-col items-center justify-center bg-black/95 backdrop-blur-md p-4 transition-all duration-300"
+          onClick={() => setActiveImage(null)}
+        >
+          {/* Close Button */}
+          <button 
+            className="absolute top-6 right-6 text-white hover:text-[#ff2a2a] text-4xl font-bold cursor-pointer transition-colors duration-300 focus:outline-none"
+            onClick={() => setActiveImage(null)}
+            aria-label="Close lightbox"
+          >
+            &times;
+          </button>
+          
+          {/* Image */}
+          <div className="relative max-w-5xl max-h-[80vh] flex items-center justify-center p-2">
+            <img 
+              src={activeImage.src} 
+              alt={activeImage.alt} 
+              className="max-w-full max-h-[75vh] rounded-xl object-contain shadow-[0_25px_60px_rgba(0,0,0,0.8)] border border-white/10"
+              onClick={(e) => e.stopPropagation()}
+            />
+          </div>
+          
+          {/* Caption */}
+          <div className="mt-4 text-white/80 font-mono tracking-widest uppercase font-bold text-xs md:text-sm text-center">
+            {activeImage.alt}
+          </div>
+        </div>
+      )}
     </section>
   );
 };
