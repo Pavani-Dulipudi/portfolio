@@ -22,7 +22,7 @@ export const personalInfo = {
 export const socialLinks = {
   github: "https://github.com/Pavani-Dulipudi",
   linkedin: "https://www.linkedin.com/in/contactpavanidulipudi",
-  instagram: null, // Disabled for Pavani
+  instagram: "https://www.instagram.com/pavani.d.2504/",
 };
 
 export const heroContent = {
@@ -81,6 +81,7 @@ export const technicalSkills = {
       title: "Programming Languages",
       skills: [
         { name: "Python", level: 90 },
+        { name: "C Programming", level: 85 },
         { name: "Java (Basics)", level: 70 }
       ]
     },
